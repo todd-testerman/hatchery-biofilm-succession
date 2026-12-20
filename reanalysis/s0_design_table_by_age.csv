@@ -1,0 +1,7 @@
+"Age","swabs_per_raceway","n_raceways","n_swabs","n_diseased","n_treated","flag"
+"9","R10=4; R20=5",2,9,0,0,"only two raceways"
+"23","R1=4; R8=7; R9=13",3,24,0,1,""
+"38","R14=9; R15=6; R6=7; R7=5",4,27,4,4,""
+"53","R18=9; R19=5; R2=8; R3=12",4,34,4,4,""
+"65","R16=8; R17=7",2,15,0,0,"only two raceways"
+"80","R4=7; R5=7",2,14,0,2,"only two raceways"

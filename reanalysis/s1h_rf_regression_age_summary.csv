@@ -1,0 +1,12 @@
+"stat","value"
+"swab_MAE_days",8.76418952122855
+"swab_R2",0.717011215320696
+"raceway_MAE_days",9.12270809699378
+"raceway_R2",0.745686387231908
+"cor_actual_vs_gap_raceway",-0.9129842982861
+"gap_Disease_coef_adj_age",0.467135503150761
+"gap_Disease_p",0.845389198855768
+"gap_Treated_coef_adj_age",-1.73239601587022
+"gap_Treated_p",0.51939271140927
+"gap_Disease_wilcox_p_unadjusted",0.742986425339367
+"gap_Treated_wilcox_p_unadjusted",0.121525533290239

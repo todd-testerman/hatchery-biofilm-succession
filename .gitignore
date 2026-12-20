@@ -70,3 +70,49 @@ Figures_all_maturity_days/SFigure_2_upset_plots_class.png
 Figures_all_maturity_days/SFigure_3_RF_25_asvs.png
 Figures_all_maturity_days/SFigure_3_RF_20_asvs.png
 Figures_all_maturity_days/tailscreen_barplots.png
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Local working files (figure checks, one-off scripts, backups)
+Figures_all_maturity_days/_*
+Figures_all_maturity_days/Raceway*
+Figures_all_maturity_days/Figure_1_barplots_landscape.png
+upset_zoom.png
+_regenerate_figure1*.R
+_relabel_depth.py
+_depth_permanova.R
+depth_permanova_results.csv
+mapping_file_all_runs_backup_*.txt
+
+# SRA submission package (not part of the analysis)
+SRA_submission/
+build_sra_submission.py
+
+# Reanalysis: only the scripts and tables the paper uses are tracked
+reanalysis/cache/
+reanalysis/logs/
+reanalysis/*.md
+reanalysis/sessionInfo.txt
+reanalysis/scripts/01_design_and_baseline.R
+reanalysis/scripts/04_*.R
+reanalysis/scripts/05_random_forest.R
+reanalysis/scripts/06_*.R
+reanalysis/scripts/07_*.R
+reanalysis/scripts/08_*.R
+reanalysis/s0_*.csv
+!reanalysis/s0_design_table_raceways.csv
+!reanalysis/s0_design_table_by_age.csv
+!reanalysis/s0_qpcr_medians_by_age.csv
+reanalysis/s1a_betadisper_swab_level_reference.csv
+reanalysis/s1b_alpha_raceway_means_lm_pairwise.csv
+reanalysis/s1d_*.csv
+reanalysis/s1e_*.csv
+reanalysis/s1f_*.csv
+reanalysis/s1g_*.csv
+reanalysis/s2_*.csv
+
+# Revision: large intermediate files and the supplementary workbook
+revision/outputs/*.rds
+revision/tables/
