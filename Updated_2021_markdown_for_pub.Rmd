@@ -116,6 +116,13 @@ theme_barplot <- theme(
   axis.title.y = element_text(size = 12, face = "bold"),
   legend.key.size = unit(0.2, "cm")
 )
+
+# Larger legend keys and text for Figure 1
+theme_fig1_legend <- theme(
+  legend.key.size = unit(0.42, "cm"),
+  legend.text  = element_text(size = 9.5),
+  legend.title = element_text(size = 13, face = "bold")
+)
 ```
 
 # --- MAIN FIGURES ---
@@ -129,7 +136,7 @@ barplot_ws_class <- comp_barplot(
   bar_outline_colour = "black", sample_order = "bray", palette = class_palette
 ) +
   facet_grid(cols = vars(Maturity_Days), scales = "free", space = "free") +
-  theme_barplot +
+  theme_barplot + theme_fig1_legend +
   guides(fill = guide_legend(ncol = 1, reverse = FALSE, title = "Class"))
 
 # Genus level
@@ -138,7 +145,7 @@ barplot_ws_genus <- comp_barplot(
   bar_outline_colour = "black", sample_order = "bray", palette = genus_palette
 ) +
   facet_grid(cols = vars(Maturity_Days), scales = "free", space = "free") +
-  theme_barplot +
+  theme_barplot + theme_fig1_legend +
   guides(fill = guide_legend(ncol = 1, reverse = FALSE, title = "Genus"))
 
 # Composite
@@ -148,6 +155,25 @@ Figure_1
 ggsave("Figures_all_maturity_days/Figure_1_barplots.png", width = 10, height = 12)
 ggsave("Figures_all_maturity_days/Figure_1_barplots_ggsave.tiff", dpi = 300)
 ggsave("Figures_all_maturity_days/Figure_1_barplots_cowplot.png", Figure_1, width = 10, height = 12)
+```
+
+## Figure 1 (Landscape Export): Barplots - Wall Swabs
+
+```{r fig1-landscape, fig.width=14, fig.height=9}
+# Landscape-oriented export of Figure 1: same panels as above, with the
+# legends reflowed to 2 columns so they fit a wider, shorter (~14 x 9 in) canvas.
+Figure_1_landscape <-
+  (barplot_ws_class +
+     guides(fill = guide_legend(ncol = 2, reverse = FALSE, title = "Class"))) /
+  (barplot_ws_genus +
+     guides(fill = guide_legend(ncol = 2, reverse = FALSE, title = "Genus"))) +
+  plot_annotation(tag_levels = "A")
+Figure_1_landscape
+
+ggsave("Figures_all_maturity_days/Figure_1_barplots_landscape.png",
+       Figure_1_landscape, width = 14, height = 9, dpi = 300)
+ggsave("Figures_all_maturity_days/Figure_1_barplots_landscape.tiff",
+       Figure_1_landscape, width = 14, height = 9, dpi = 300)
 ```
 
 ## Figure 2: Beta Diversity
@@ -298,8 +324,8 @@ merged_for_faith_ws <- merge(psmelt_ws_rarefy, faith_all_groups_ws, by = "Sample
 merged_for_faith_ws <- as_data_frame(merged_for_faith_ws)
 
 faith_ws <- ggplot(merged_for_faith_ws, aes(y = PD, x = Maturity_Days, color = Maturity_Days)) +
-  geom_boxplot(show.legend = TRUE, outlier.size = 0.2, lwd = 0.25) +
-  geom_point(size = 0.2) +
+  geom_boxplot(show.legend = TRUE, outlier.shape = NA, lwd = 0.4) +
+  geom_jitter(size = 1.2, width = 0.15, alpha = 0.6) +
   theme_bw() +
   theme(strip.background = element_blank(), strip.text.x = element_blank(),
         axis.text.x = element_blank(), axis.title.x = element_blank()) +
@@ -314,7 +340,7 @@ write.table(faith_wilcox_ws, "faith_wilcox_ws.csv", sep = ",")
 
 # --- Shannon ---
 shannon_ws <- plot_richness(phy_wall_swabs_rarefy, x = "Maturity_Days", measures = "Shannon", color = "Maturity_Days")
-shannon_ws <- shannon_ws + geom_boxplot(data = shannon_ws$data, show.legend = TRUE, outlier.size = 0.2, lwd = 0.25) + geom_point(size = 0.2)
+shannon_ws <- shannon_ws + geom_boxplot(data = shannon_ws$data, show.legend = TRUE, outlier.shape = NA, lwd = 0.4) + geom_jitter(size = 1.2, width = 0.15, alpha = 0.6)
 shannon_ws$layers <- shannon_ws$layers[-1]
 shannon_ws <- shannon_ws + theme_bw() +
   theme(strip.background = element_blank(), strip.text.x = element_blank(),
@@ -332,7 +358,7 @@ write.table(shannon_wilcox_ws, "shannon_wilcox_ws.csv", sep = ",")
 
 # --- Observed ASVs ---
 observed_ASV_ws <- plot_richness(phy_wall_swabs_rarefy, x = "Maturity_Days", measures = "Observed", color = "Maturity_Days")
-observed_ASV_ws <- observed_ASV_ws + geom_boxplot(data = observed_ASV_ws$data, show.legend = TRUE, outlier.size = 0.2, lwd = 0.25) + geom_point(size = 0.2)
+observed_ASV_ws <- observed_ASV_ws + geom_boxplot(data = observed_ASV_ws$data, show.legend = TRUE, outlier.shape = NA, lwd = 0.4) + geom_jitter(size = 1.2, width = 0.15, alpha = 0.6)
 observed_ASV_ws$layers <- observed_ASV_ws$layers[-1]
 observed_ASV_ws <- observed_ASV_ws + theme_bw() +
   theme(strip.background = element_blank(), strip.text.x = element_blank(),
@@ -392,8 +418,8 @@ tapply(sd_ws$Copies_16S, sd_ws$Maturity_Group, median)
 
 # Boxplot
 qpcr_plot <- ggplot(sd_ws, aes(x = Maturity_Days, y = Copies_16S, color = Maturity_Days)) +
-  geom_boxplot(show.legend = TRUE, outlier.size = 0.2, lwd = 0.25) +
-  geom_point(size = 0.2) +
+  geom_boxplot(show.legend = TRUE, outlier.shape = NA, lwd = 0.4) +
+  geom_jitter(size = 1.2, width = 0.15, alpha = 0.6) +
   scale_y_log10(labels = scales::comma) +
   theme_bw() +
   labs(color = "Age (Days)", y = "16S rRNA gene copies", x = "Biofilm Age (Days)") +
@@ -565,7 +591,7 @@ make_taxon_boxplot <- function(data, taxon_col, taxon_name, y_limits, y_breaks, 
   subset_data <- subset(data, get(taxon_col) == taxon_name)
   ggplot(subset_data, aes(x = Maturity_Days, y = Abundance)) +
     geom_boxplot(outlier.shape = NA) +
-    geom_point(aes(colour = Maturity_Days)) +
+    geom_jitter(aes(colour = Maturity_Days), size = 1.2, width = 0.15, alpha = 0.6) +
     theme_bw() +
     theme(text = element_text(size = 12),
           axis.text.x = element_blank(), axis.title.x = element_blank()) +
