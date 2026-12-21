@@ -1,0 +1,131 @@
+R version 4.4.1 (2024-06-14 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=English_United States.utf8 
+[2] LC_CTYPE=English_United States.utf8   
+[3] LC_MONETARY=English_United States.utf8
+[4] LC_NUMERIC=C                          
+[5] LC_TIME=English_United States.utf8    
+
+time zone: America/New_York
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+ [1] knitr_1.49                  rmarkdown_2.29             
+ [3] arsenal_3.6.3               devEMF_4.5                 
+ [5] metagMisc_0.5.0             UpSetR_1.4.0               
+ [7] pairwiseAdonis_0.4.1        cluster_2.1.6              
+ [9] compositions_2.0-8          rstatix_0.7.2              
+[11] microbiomeutilities_1.00.17 MicEco_0.9.19              
+[13] scales_1.3.0                viridis_0.6.5              
+[15] viridisLite_0.4.2           ggpubr_0.6.0               
+[17] openxlsx_4.2.8.1            ggrepel_0.9.6              
+[19] ggtext_0.1.2                patchwork_1.3.0            
+[21] MicrobiotaProcess_1.18.0    ComplexUpset_1.3.3         
+[23] rsample_1.2.1               randomForest_4.7-1.2       
+[25] ANCOMBC_2.8.0               btools_0.0.1               
+[27] emmeans_2.0.3               pbkrtest_0.5.3             
+[29] lmerTest_3.1-3              lme4_1.1-35.5              
+[31] Matrix_1.7-0                vegan_2.6-8                
+[33] lattice_0.22-6              permute_0.9-7              
+[35] microbiome_1.28.0           microViz_0.12.6            
+[37] lubridate_1.9.4             forcats_1.0.0              
+[39] stringr_1.5.1               dplyr_1.1.4                
+[41] purrr_1.0.2                 readr_2.1.5                
+[43] tidyr_1.3.1                 tibble_3.2.1               
+[45] ggplot2_3.5.1               tidyverse_2.0.0            
+[47] qiime2R_0.99.6              phyloseq_1.50.0            
+
+loaded via a namespace (and not attached):
+  [1] fs_1.6.5                    matrixStats_1.4.1          
+  [3] gghalves_0.1.4              RColorBrewer_1.1-3         
+  [5] httr_1.4.7                  doParallel_1.0.17          
+  [7] numDeriv_2016.8-1.1         tools_4.4.1                
+  [9] doRNG_1.8.6.1               backports_1.5.0            
+ [11] R6_2.6.0                    DT_0.33                    
+ [13] lazyeval_0.2.2              mgcv_1.9-1                 
+ [15] rhdf5filters_1.18.0         withr_3.0.2                
+ [17] gridExtra_2.3               bayesm_3.1-6               
+ [19] cli_3.6.3                   Biobase_2.66.0             
+ [21] sandwich_3.1-1              robustbase_0.99-4-1        
+ [23] mvtnorm_1.3-3               proxy_0.4-27               
+ [25] yulab.utils_0.2.0           foreign_0.8-86             
+ [27] parallelly_1.42.0           bbmle_1.0.25.1             
+ [29] readxl_1.4.3                rstudioapi_0.17.1          
+ [31] generics_0.1.3              gridGraphics_0.5-1         
+ [33] gtools_3.9.5                car_3.1-3                  
+ [35] zip_2.3.2                   biomformat_1.34.0          
+ [37] DescTools_0.99.58           S4Vectors_0.44.0           
+ [39] abind_1.4-8                 lifecycle_1.0.4            
+ [41] multcomp_1.4-28             yaml_2.3.10                
+ [43] carData_3.0-5               SummarizedExperiment_1.36.0
+ [45] rhdf5_2.50.1                SparseArray_1.6.0          
+ [47] Rtsne_0.17                  grid_4.4.1                 
+ [49] bdsmatrix_1.3-7             crayon_1.5.3               
+ [51] haven_2.5.4                 pillar_1.10.1              
+ [53] GenomicRanges_1.58.0        boot_1.3-30                
+ [55] gld_2.6.6                   estimability_1.5.1         
+ [57] codetools_0.2-20            picante_1.8.2              
+ [59] glue_1.8.0                  ggfun_0.1.8                
+ [61] data.table_1.16.4           vctrs_0.6.5                
+ [63] treeio_1.30.0               Rdpack_2.6.2               
+ [65] cellranger_1.1.0            gtable_0.3.6               
+ [67] xfun_0.49                   rbibutils_2.3              
+ [69] S4Arrays_1.6.0              libcoin_1.0-10             
+ [71] coda_0.19-4.1               survival_3.6-4             
+ [73] pheatmap_1.0.12             iterators_1.0.14           
+ [75] gmp_0.7-5                   TH.data_1.1-3              
+ [77] nlme_3.1-164                ggtree_3.14.0              
+ [79] bit64_4.5.2                 GenomeInfoDb_1.42.1        
+ [81] tensorA_0.36.2.1            rpart_4.1.23               
+ [83] colorspace_2.1-1            BiocGenerics_0.52.0        
+ [85] Hmisc_5.2-2                 nnet_7.3-19                
+ [87] ade4_1.7-22                 NADA_1.6-1.1               
+ [89] Exact_3.3                   tidyselect_1.2.1           
+ [91] bit_4.5.0.1                 compiler_4.4.1             
+ [93] htmlTable_2.4.3             expm_1.0-0                 
+ [95] xml2_1.3.6                  DelayedArray_0.32.0        
+ [97] checkmate_2.3.2             DEoptimR_1.1-3-1           
+ [99] digest_0.6.37               minqa_1.2.8                
+[101] XVector_0.46.0              htmltools_0.5.8.1          
+[103] pkgconfig_2.0.3             base64enc_0.1-3            
+[105] MatrixGenerics_1.18.0       fastmap_1.2.0              
+[107] rlang_1.1.4                 htmlwidgets_1.6.4          
+[109] UCSC.utils_1.2.0            zCompositions_1.5.0-4      
+[111] farver_2.1.2                zoo_1.8-12                 
+[113] jsonlite_1.8.9              energy_1.7-12              
+[115] magrittr_2.0.3              modeltools_0.2-23          
+[117] Formula_1.2-5               GenomeInfoDbData_1.2.13    
+[119] ggplotify_0.1.2             Rhdf5lib_1.28.0            
+[121] munsell_0.5.1               Rcpp_1.0.13-1              
+[123] ape_5.8-1                   ggnewscale_0.5.0           
+[125] furrr_0.3.1                 CVXR_1.0-15                
+[127] stringi_1.8.4               ggstar_1.0.4               
+[129] rootSolve_1.8.2.4           zlibbioc_1.52.0            
+[131] MASS_7.3-60.2               plyr_1.8.9                 
+[133] parallel_4.4.1              listenv_0.9.1              
+[135] doSNOW_1.0.20               lmom_3.2                   
+[137] Biostrings_2.74.1           splines_4.4.1              
+[139] gridtext_0.1.5              multtest_2.62.0            
+[141] hms_1.1.3                   igraph_2.1.2               
+[143] ggtreeExtra_1.16.0          ggsignif_0.6.4             
+[145] rngtools_1.5.2              reshape2_1.4.4             
+[147] stats4_4.4.1                evaluate_1.0.3             
+[149] tzdb_0.4.0                  nloptr_2.1.1               
+[151] foreach_1.5.2               future_1.34.0              
+[153] eulerr_7.0.2                coin_1.4-3                 
+[155] broom_1.0.7                 xtable_1.8-4               
+[157] Rmpfr_1.0-0                 e1071_1.7-16               
+[159] tidytree_0.4.6              class_7.3-22               
+[161] gsl_2.1-8                   snow_0.4-4                 
+[163] truncnorm_1.0-9             aplot_0.2.4                
+[165] IRanges_2.40.1              timechange_0.3.0           
+[167] globals_0.16.3             

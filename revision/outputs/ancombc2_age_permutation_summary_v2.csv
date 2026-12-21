@@ -1,0 +1,13 @@
+"stat","value"
+"genera",280
+"fourth_pass_genera",20
+"fourth_pass_permutations",99999
+"holm_lt_0.05",3
+"BH_lt_0.05",19
+"BH_lt_0.05_before",20
+"BH_cutoff_p",0.00339285714285714
+"BH_decisions_within_mc_error",0
+"p_lt_0.05",74
+"p_lt_0.01",37
+"BH_lt_0.05_increasing",14
+"BH_lt_0.05_decreasing",5

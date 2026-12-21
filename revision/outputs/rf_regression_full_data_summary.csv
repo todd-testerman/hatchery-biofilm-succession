@@ -1,0 +1,7 @@
+"stat","value"
+"OOB_pct_var_explained",87.6870568342732
+"OOB_MSE",49.9779506435437
+"ntree",750
+"mtry",31
+"n_swabs",123
+"top25_in_all_17_folds",11

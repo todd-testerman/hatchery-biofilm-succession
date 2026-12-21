@@ -1,0 +1,11 @@
+"stat","value"
+"genera_tested",280
+"genera_with_estimate",280
+"holm_q_lt_0.05",2
+"BH_q_lt_0.05",2
+"raw_p_lt_0.05",41
+"raw_p_lt_0.05_expected_by_chance",14
+"smallest_p",3.36005439198368e-05
+"smallest_q_BH",0.0094081522975543
+"holm_threshold_smallest_p",0.000178571428571429
+"passed_pseudo_count_check",161

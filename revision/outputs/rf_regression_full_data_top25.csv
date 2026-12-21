@@ -1,0 +1,26 @@
+"feature","IncNodePurity","Family","Genus","rank","n_loro_folds_in_top25"
+"ASV65836a171627040ff5412b36230c0272",1717.97629626168,"Saprospiraceae","Saprospiraceae Family",1,17
+"ASVedb114398ced5bf958f4f404493a6642",1536.81841882613,"Saprospiraceae","Haliscomenobacter",2,17
+"ASVd464aeb9d76d2c31ab25f8a630439a35",1307.12583364178,"Rhodobacteraceae","Rhodobacteraceae Family",3,17
+"ASV83390d4e1366486170dcf19ed1b1813e",1186.90881172417,"Verrucomicrobiaceae","Verrucomicrobiaceae Family",4,17
+"ASVa980229a055bf791e08c1f163e019813",1132.04906855314,"Saprospiraceae","Saprospiraceae Family",5,17
+"ASV6541f407bcc7ea4fe4a6063ffa52b619",955.816042863455,"Saprospiraceae","Saprospiraceae Family",6,17
+"ASV938031553909fcc4437ff3a26cd012f5",941.299307033515,"Saprospiraceae","Saprospiraceae Family",7,14
+"ASVc07d2f6019bd83c6050549cd5a890fde",803.438380495959,"Saprospiraceae","Saprospiraceae Family",8,17
+"ASV2c66bee8be96491ca8a7073bef5f99ea",736.725127599492,"Verrucomicrobiaceae","Verrucomicrobiaceae Family",9,13
+"ASV1accbdd180943862009e8c17f1393df8",736.080634346985,"Rhizobiales_Incertae_Sedis","Phreatobacter",10,13
+"ASVac2280a6da7753b5c8a2b8d09253285d",674.226878621939,"Sphingomonadaceae","Sphingorhabdus",11,16
+"ASV79029fa983ec4eda60117a273a52cfc0",657.262763310681,"Caulobacteraceae","Caulobacter",12,17
+"ASVe93fb6d6547dd77387d1d9a70bc8eead",652.524483511166,"Verrucomicrobiae Class","Verrucomicrobiae Class",13,11
+"ASV8abd3585c9b1660fdd408406819f4295",602.362339429825,"Rhodobacteraceae","Rhodobacteraceae Family",14,17
+"ASV318a2dc4bf9117dd3a03ab8c2a4b16cc",591.122542969361,"PB19","PB19",15,17
+"ASV12a3ce18fe1e21f71614db31daa6b0cd",551.669448766922,"Spirosomaceae","Runella",16,17
+"ASV732b7684b029ac673dce35e18b4f3c16",533.538918429744,"Bdellovibrionaceae","OM27_clade",17,13
+"ASV65f5183859116b9908a18398a77ca081",522.073085783065,"Phaselicystidaceae","Phaselicystis",18,10
+"ASV720878b03565958a6f444e6ff3646cd8",497.056860199502,"Rhodobacteraceae","Rhodobacteraceae Family",19,9
+"ASV9581a659371305fef8da0c0c19624420",495.246447803233,"Spirosomaceae","Rudanella",20,4
+"ASVce3e080723c09bdf9ae5cf385f212147",487.4785195991,"Chitinophagales Order","Chitinophagales Order",21,8
+"ASV944cd81384623bc64bab218508cd5b0f",483.899231688936,"Myxococcaceae","P3OB-42",22,2
+"ASVb3e1a238e076f210feaedc06c75635ac",446.061609607937,"Saprospiraceae","Saprospiraceae Family",23,13
+"ASVcd5fb65f2ea9c353caf1cec549077da5",439.503575148865,"Sphingomonadaceae","Sphingorhabdus",24,3
+"ASV5715ae257ea8de07cca43aa863484aa0",439.31343052174,"Saprospiraceae","Saprospiraceae Family",25,13
